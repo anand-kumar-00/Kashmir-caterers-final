@@ -13,7 +13,7 @@
     <title>Kashmir Caterers | Wedding &amp; Event Catering | Jammu</title>
     <meta name="description" content="Kashmir Caterers — Dovetail in quality &amp; quantity. Authentic Kashmiri catering for weddings, birthdays, corporate events &amp; BBQ. Serving Jammu and surrounding areas. Call 9419123005.">
     <meta name="keywords" content="Kashmir Caterers Jammu, wedding catering Jammu, Kashmiri catering Jammu, outdoor catering Jammu, event catering Akalpur, Qila Mubarak catering">
-    <meta name="author" content="Anand Kumar" id="author">
+    <meta name="author" content="Anand Kumar" id="page-author">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://www.kashmircaterers.com/">
 
@@ -82,16 +82,60 @@
     </script>
 
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="styles/main.css">
-    <link rel="stylesheet" href="styles/header.css">
-    <link rel="stylesheet" href="styles/hero.css">
-    <link rel="stylesheet" href="styles/services.css">
-    <link rel="stylesheet" href="styles/gallery.css">
-    <link rel="stylesheet" href="styles/locations.css">
-    <link rel="stylesheet" href="styles/footer.css">
-    <link rel="stylesheet" href="styles/modals.css">
-    <link rel="stylesheet" href="styles/feedback.css">
+    
 
     <!-- Google Maps: static embed — no API key required -->
 </head>
+<body>
+
+    <!-- ============================
+         HEADER / NAVIGATION
+         ============================ -->
+    <header class="site-header" role="banner">
+        <div class="page-container">
+            <div class="site-header-content">
+
+                <!-- Logo -->
+                <a href="/" class="brand-logo" aria-label="Kashmir Caterers — home">
+                    <img src="./images/logo.jpg" width="56" height="56"
+                         alt="Kashmir Caterers logo">
+                    <span class="brand-name">Kashmir Caterers
+                        <span class="brand-tagline">Dovetail in quality &amp; quantity</span>
+                    </span>
+                </a>
+
+                <!-- Primary navigation — one clear path -->
+                <nav class="main-navigation" id="main-navigation-menu" role="navigation" aria-label="Main navigation">
+
+                    <a href="pages/menu.html" class="navigation-link" id="view-menu-link"
+                       data-key="navMenu">View Menu</a>
+
+                    <a href="#gallery" class="navigation-link" id="gallery-link"
+                       data-key="navExplore">Gallery</a>
+
+                    <a href="showcase.html" class="navigation-link">Services</a>
+
+                    <a href="#locations" class="navigation-link">Contact &amp; Locations</a>
+
+                    <!-- Always-visible primary CTA -->
+                    <a href="#" class="navigation-link booking-button" id="book-now-button"
+                       data-key="navBooking" role="button" onclick="openBookingModal(event); return false;">Book Now</a>
+                  </nav>
+
+                  <!-- Language + Auth -->
+                <div class="header-tools">
+
+                    <div class="language-picker">
+
+                        <span class="language-icon" aria-hidden="true">◎</span>
+
+                        <select id="language-selector" aria-label="Select language">
+
+                            <option value="en">English</option>
+                            <option value="hi">हिंदी</option>
+                            <option value="ur">اردو</option>
+                            <option value="pa">ਪੰਜਾਬੀ</option>
+                        </select>
+                    </div>
+
 
